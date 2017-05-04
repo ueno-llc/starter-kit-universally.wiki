@@ -51,5 +51,5 @@ Add the features you want into the **feature-detects** list.
 ```js
 import Modernizr from 'modernizr';
 
-Modernizr.on('flash', hasFlash => !hasFlash && alert('No flash awesomeness for you...'));
+Modernizr.on('flash', has => !has && alert('No flash awesomeness for you...'));
 ```
