@@ -41,7 +41,7 @@ Add the features you want into the **feature-detects** list.
   "minify": true,
   "options": [],
   "feature-detects": [
-    "elem/picture",
+    "flash",
     "..."
   ]
 }
